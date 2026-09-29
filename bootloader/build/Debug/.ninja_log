@@ -1,0 +1,26 @@
+# ninja log v7
+3	61	1790717694365722723	CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj	1a5fb7712a69b60d
+2	86	1790717694365091503	CMakeFiles/bootloader.dir/Core/Src/sysmem.c.obj	d07249cb1b61632
+2	281	1790717694365288270	CMakeFiles/bootloader.dir/Core/Src/syscalls.c.obj	2ef51646fbdb54a0
+8	455	1790719930543448521	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj	ce6d66001bd040d1
+4	508	1790719930540132541	CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj	fc73276f4e04dbc6
+3	499	1790719930537581086	CMakeFiles/bootloader.dir/Core/Src/main.c.obj	539fb42a643d4cba
+7	682	1790719930543155833	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj	19dd8de9b431f77c
+9	620	1790719930544893307	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj	415db9f71a82dae2
+9	623	1790719930545258773	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj	72365ce5ca903c72
+4	501	1790719930538581116	CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj	872c07ef82f73bc8
+7	505	1790719930542800461	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj	8b8ece3a133729cf
+8	618	1790719930543736146	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj	e40aef4fd2a2eda7
+8	662	1790719930544006893	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj	892608604dc4965c
+7	665	1790719930542466908	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj	817dcfa202646d2
+6	609	1790719930541959021	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj	e2481f92c7684020
+10	563	1790719930545580669	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj	137a5448d8419ace
+5	483	1790719930540950234	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj	8a568b00b25e9b9
+455	780	1790719930991437050	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj	8fccb7c6fc909fbf
+9	536	1790719930544614031	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj	bbc1716c53d5777b
+8	664	1790719930544317865	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj	7dfcafa043251143
+94	146	1790721414660500442	bootloader.elf	99660c7574d7101e
+2	21	1790717682434811005	CMakeFiles/clean.additional	4f1486b7750b057f
+21	30	1790717682453806736	clean	7adf74806070bde8
+16	94	1790721414581833802	CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj	c0e63e8043ed6bdf
+5	780	1790719930541357378	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj	9450d8393ea24e55

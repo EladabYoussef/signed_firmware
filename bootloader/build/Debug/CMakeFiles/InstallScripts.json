@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/nidhogg/Desktop/projects/signed_firmware/bootloader/build/Debug/cmake_install.cmake",
+		"/home/nidhogg/Desktop/projects/signed_firmware/bootloader/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
