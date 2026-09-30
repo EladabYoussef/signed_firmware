@@ -24,3 +24,5 @@
 21	30	1790717682453806736	clean	7adf74806070bde8
 16	94	1790721414581833802	CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj	c0e63e8043ed6bdf
 5	780	1790719930541357378	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj	9450d8393ea24e55
+4	74	1790756696399001475	CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj	c0e63e8043ed6bdf
+74	135	1790756696469001476	bootloader.elf	99660c7574d7101e

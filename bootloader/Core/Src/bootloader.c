@@ -10,7 +10,7 @@
 
         volatile uint32_t* reset_handler_add = (volatile uint32_t*)(APP_BASE_ADDRESS + 4U);
         void_fn reset_handler = (void_fn)(*reset_handler_add);
-        uint32_t app_sp = *(volatile uint32_t*)APP_BASE_ADDRESS;
+        uint32_t app_sp = *(volatile uint32_t*)APP_BASE_ADDRESS;    
 
         __disable_irq();
         SCB->VTOR = APP_BASE_ADDRESS;
