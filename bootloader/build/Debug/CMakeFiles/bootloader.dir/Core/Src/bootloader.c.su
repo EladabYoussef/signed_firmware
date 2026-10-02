@@ -1,1 +1,1 @@
-/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/bootloader.c:8:10:jump_to_application	24	static
+/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/bootloader.c:8:10:jump_to_application	24	static,ignoring_inline_asm
