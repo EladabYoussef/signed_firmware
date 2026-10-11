@@ -44,8 +44,9 @@ typedef struct parser_t {
     uint8_t crc;
 }parser_t;
 
+extern parser_t parser_state;
 
 void comms_setup();
-void comms_read(const packet_t *packet)
-uint8_t comms_compute_crc(const packet_t *packet)
-parser_event_e parse_byte(uint8_t byte, parser_t *parser);
+void comms_read(const packet_t *packet);
+uint8_t comms_compute_crc(const packet_t *packet);
+parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser);
