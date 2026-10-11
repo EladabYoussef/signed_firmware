@@ -35,7 +35,8 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME}
-    Core/Src/bootloader.c)
+    Core/Src/bootloader.c
+    Core/Src/comms.c)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
