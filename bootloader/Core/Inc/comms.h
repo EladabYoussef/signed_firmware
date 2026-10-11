@@ -20,9 +20,15 @@ typedef enum parser_event_e {
     VALID_PACKET
 }parser_event_e;
 
+typedef enum packet_type_e {
+    ACK_PACKET,
+    NACK_PACKET,
+    DATA_PACKET
+}packet_type_e;
+
 typedef struct packet_t {
     uint8_t sof;
-    uint8_t type;
+    packet_type_e type;
     uint8_t length;
     uint8_t sequence;
     uint8_t data[MAX_DATA_LENGTH];
@@ -38,4 +44,8 @@ typedef struct parser_t {
     uint8_t crc;
 }parser_t;
 
+
+void comms_setup();
+void comms_read(const packet_t *packet)
+uint8_t comms_compute_crc(const packet_t *packet)
 parser_event_e parse_byte(uint8_t byte, parser_t *parser);
