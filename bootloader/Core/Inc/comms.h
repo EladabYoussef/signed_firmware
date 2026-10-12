@@ -1,4 +1,5 @@
 #include <stdint.h>
+#include <string.h>
 
 #define MAX_DATA_LENGTH (16)
 
@@ -16,6 +17,7 @@ typedef enum parser_event_e {
     INVALID_TYPE,
     INVALID_LENGTH,
     INCORRECT_CRC,
+    INVALID_DATA_BYTE,
     BYTE_OK,
     VALID_PACKET
 }parser_event_e;
@@ -48,5 +50,5 @@ extern parser_t parser_state;
 
 void comms_setup();
 void comms_read(const packet_t *packet);
-uint8_t comms_compute_crc(const packet_t *packet);
+uint8_t running_crc(uint8_t byte, uint8_t curr_crc);
 parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser);
