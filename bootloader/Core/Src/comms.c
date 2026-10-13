@@ -1,4 +1,5 @@
 #include "comms.h"
+#include <stdint.h>
 
 static packet_t received_packet = {
     .sof = 0xa5,
@@ -9,12 +10,17 @@ static packet_t received_packet = {
     .crc = 0
 };
 
-static packet_t ack_packet =  {
+static receiver_packet_t ack_packet =  {
     .sof = 0xa5,
     .type = ACK_PACKET,
-    .length = 0,
     .sequence = 0,
-    .data = {0},
+    .crc = 0
+};
+
+static receiver_packet_t nack_packet =  {
+    .sof = 0xa5,
+    .type = NACK_PACKET,
+    .sequence = 0,
     .crc = 0
 };
 
@@ -23,7 +29,6 @@ parser_t parser_state = {
     .current_state = 0,
     .data_bytes_read = 0,
     .length = 0,
-    .payload = {0},
     .crc = 0
 };
 
@@ -35,19 +40,26 @@ static void comms_parser_setup(parser_t *parser) {
     parser->crc = 0;
 }
 
-static uint8_t comms_compute_crc(const packet_t *packet){
+static uint8_t running_crc(uint8_t byte, uint8_t curr_crc) {
 
 }
 
-static void setup_ack_packet() {
-    ack_packet.length = 1;
-    memset(&ack_packet, 0xff, sizeof(packet_t));
-    ack_packet.crc = comms_compute_crc(&ack_packet);
+static uint8_t comms_compute_crc(const uint8_t *packet, uint8_t length){
+
+}
+
+static uint8_t setup_ack_nack_packet(receiver_packet_t *packet) {
+    if(packet->type != ACK_PACKET && packet->type != NACK_PACKET) {
+        return 1;
+    }
+    packet->crc = comms_compute_crc((uint8_t*)(packet + SOF_LENGTH), sizeof(receiver_packet_t) - SOF_LENGTH - CRC_LENGTH);
+    return 0;
 }
 
 void comms_setup() {
     comms_parser_setup(&parser_state);
-    setup_ack_packet();
+    setup_ack_nack_packet(&ack_packet);
+    setup_ack_nack_packet(&nack_packet);
 }
 
 parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
