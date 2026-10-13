@@ -5,6 +5,9 @@
 #define CRC_LENGTH (1)
 #define SOF_LENGTH (1)
 
+extern uint8_t packet_read;
+extern uint8_t* packet_buffer;
+
 typedef enum parser_state_e {
     REC_SOF,
     REC_TYPE,
@@ -28,6 +31,12 @@ typedef enum transport_event_e{
     SENT_NACK,
     SENT_ACK,
 }transport_event_e;
+
+typedef enum transport_layer_event_e {
+    INCORRECT_SEQUENCE,
+    REPEATED_SEQUENCE,
+    CORRECT_SEQUENCE
+}transport_layer_event_e;
 
 typedef enum packet_type_e {
     ACK_PACKET,
@@ -64,6 +73,5 @@ extern parser_t parser_state;
 
 void comms_setup();
 void send_packet(packet_type_e type);
-void comms_read(const packet_t *packet);
 parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser);
 transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output);
