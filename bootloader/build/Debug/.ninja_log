@@ -19,11 +19,13 @@
 1	66	1791840473775512519	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj	170455d367d2ad1c
 39	164	1791840304943024892	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj	40c6a6b22b75a27b
 25	167	1791840304928024945	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj	4e8ff0ef643470f3
-21	60	1791840705912515469	bootloader.elf	caacda862ee78209
+76	281	1791903349434753843	bootloader.elf	caacda862ee78209
 0	2	1790972000393140227	CMakeFiles/clean.additional	e008c9c1675ddba1
 2	5	1790972000395140255	clean	193faed5eee435d9
 20	111	1791840304923024963	CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj	cae5c192840d930d
 22	205	1791840304925446336	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj	73e615dcb0bd71bf
-1	21	1791840705891595593	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
 3	75	1791903349361759092	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
-76	281	1791903349434753843	bootloader.elf	caacda862ee78209
+0	22	1792170477391333531	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
+22	92	1792170477413333356	bootloader.elf	caacda862ee78209
+1	21	1792171785372354692	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
+21	53	1792171785392537471	bootloader.elf	caacda862ee78209

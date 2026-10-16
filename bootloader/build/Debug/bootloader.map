@@ -1789,6 +1789,8 @@ Discarded input sections
                 0x00000000        0x4 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .data.nack_packet
                 0x00000000        0x4 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .bss.current_sequence
+                0x00000000        0x1 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .bss.parser_state
                 0x00000000        0x8 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .text.comms_parser_setup
@@ -1801,14 +1803,18 @@ Discarded input sections
                 0x00000000       0x3a CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .text.comms_setup
                 0x00000000       0x28 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .text.send_ack_nack_packet
+                0x00000000       0x16 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .text.comms_parse_byte
                 0x00000000      0x188 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_info    0x00000000      0x3b2 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_abbrev  0x00000000      0x181 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .text.comms_transport_packet
+                0x00000000       0x90 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_info    0x00000000      0x450 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_abbrev  0x00000000      0x1a0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_aranges
-                0x00000000       0x48 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+                0x00000000       0x58 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_rnglists
-                0x00000000       0x32 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+                0x00000000       0x3f CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000      0x130 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000      0xad8 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000       0x22 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
@@ -1832,11 +1838,11 @@ Discarded input sections
  .debug_macro   0x00000000       0x10 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000       0x3c CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000       0x20 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_macro   0x00000000       0x16 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_line    0x00000000      0x506 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_str     0x00000000     0x6ed3 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_macro   0x00000000       0x1c CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_line    0x00000000      0x579 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_str     0x00000000     0x6f8d CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .comment       0x00000000       0x44 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_frame   0x00000000       0xe0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_frame   0x00000000      0x128 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .ARM.attributes
                 0x00000000       0x34 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .group         0x00000000        0xc CMakeFiles/bootloader.dir/Core/Src/main.c.obj

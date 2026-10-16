@@ -1,12 +1,10 @@
 #include <stdint.h>
 #include <string.h>
 
-#define MAX_DATA_LENGTH (16)
-#define CRC_LENGTH (1)
-#define SOF_LENGTH (1)
-
-extern uint8_t packet_read;
-extern uint8_t* packet_buffer;
+#define PACKET_BUFFER_LENGTH (8U)
+#define MAX_DATA_LENGTH (16U)
+#define CRC_LENGTH (1U)
+#define SOF_LENGTH (1U)
 
 typedef enum parser_state_e {
     REC_SOF,
@@ -28,21 +26,16 @@ typedef enum parser_event_e {
 }parser_event_e;
 
 typedef enum transport_event_e{
-    SENT_NACK,
     SENT_ACK,
+    SENT_NACK_INCORRECT_SEQUENCE,
+    SENT_NACK_INVALID_PACKET
+    
 }transport_event_e;
-
-typedef enum transport_layer_event_e {
-    INCORRECT_SEQUENCE,
-    REPEATED_SEQUENCE,
-    CORRECT_SEQUENCE
-}transport_layer_event_e;
 
 typedef enum packet_type_e {
     ACK_PACKET,
     NACK_PACKET,
-    DATA_PACKET,
-
+    DATA_PACKET
 }packet_type_e;
 
 typedef struct packet_t {
@@ -69,9 +62,9 @@ typedef struct parser_t {
     uint8_t crc;
 }parser_t;
 
+extern uint8_t packet_buffer[(PACKET_BUFFER_LENGTH) * sizeof(packet_t)];
 extern parser_t parser_state;
 
 void comms_setup();
-void send_packet(packet_type_e type);
 parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser);
 transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output);

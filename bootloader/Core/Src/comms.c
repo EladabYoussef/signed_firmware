@@ -24,6 +24,9 @@ static receiver_packet_t nack_packet =  {
     .crc = 0
 };
 
+// will start numbering at 1, don't wanna bother with a nothing_received_yet flag
+static uint8_t current_sequence = 0;
+
 parser_t parser_state = {
     .received_packet = NULL,
     .current_state = 0,
@@ -44,7 +47,7 @@ static uint8_t running_crc(uint8_t byte, uint8_t curr_crc) {
 
 }
 
-static uint8_t comms_compute_crc(const uint8_t *packet, uint8_t length){
+static uint8_t comms_compute_crc(const void *packet, packet_type_e type){
 
 }
 
@@ -52,7 +55,7 @@ static uint8_t setup_ack_nack_packet(receiver_packet_t *packet) {
     if(packet->type != ACK_PACKET && packet->type != NACK_PACKET) {
         return 1;
     }
-    packet->crc = comms_compute_crc((uint8_t*)(packet + SOF_LENGTH), sizeof(receiver_packet_t) - SOF_LENGTH - CRC_LENGTH);
+    packet->crc = comms_compute_crc(packet, packet->type);
     return 0;
 }
 
@@ -60,6 +63,10 @@ void comms_setup() {
     comms_parser_setup(&parser_state);
     setup_ack_nack_packet(&ack_packet);
     setup_ack_nack_packet(&nack_packet);
+}
+
+static void send_ack_nack_packet(packet_type_e type) {
+
 }
 
 parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
@@ -111,7 +118,7 @@ parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
                 parser->received_packet->data[parser->data_bytes_read] = byte;
                 parser->crc = running_crc(byte, parser->crc);
                 parser->data_bytes_read++;
-                if(parser->data_bytes_read == MAX_DATA_LENGTH - 1) {
+                if(parser->data_bytes_read == MAX_DATA_LENGTH) {
                     parser->current_state = REC_CRC;
                 }
                 return BYTE_OK;
@@ -133,4 +140,23 @@ parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
             return BYTE_DISCARDED;
         }
     }
+}
+
+transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output) {
+    if(parsing_output != VALID_PACKET) {
+        send_ack_nack_packet(NACK_PACKET);
+        return SENT_NACK_INVALID_PACKET;
+    }
+    if((packet->sequence != (uint8_t)(current_sequence + 1u)) && (packet->sequence != (current_sequence))) {
+        send_ack_nack_packet(NACK_PACKET);
+        return SENT_NACK_INCORRECT_SEQUENCE;
+    }
+    else if (packet->sequence == (uint8_t)(current_sequence + 1u)) {
+        ++current_sequence;
+    }
+    ack_packet.sequence = current_sequence;
+    ack_packet.crc = comms_compute_crc(&ack_packet, ACK_PACKET);
+    send_ack_nack_packet(ACK_PACKET);
+
+    return SENT_ACK;
 }
