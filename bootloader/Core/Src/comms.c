@@ -1,7 +1,9 @@
 #include "comms.h"
 #include <stdint.h>
 
-uint8_t packet_buffer[(PACKET_BUFFER_LENGTH) * sizeof(packet_t)];
+uint8_t packet_buffer[PACKET_BUFFER_LENGTH * PACKET_SIZE];
+packet_buffer_state_e buffer_state = NOTHING_ARRIVED;
+
 
 static packet_t received_packet = {
     .sof = 0xa5,
@@ -161,4 +163,29 @@ transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e 
     send_ack_nack_packet(ACK_PACKET);
 
     return SENT_ACK;
+}
+
+comms_state_t comms_update(void) {
+    comms_state_t comms_state;
+    uint8_t buffer_offset = 0;
+    parser_event_e parser_event;
+    transport_event_e transport_event;
+
+    if(buffer_state == SECOND_HALF_FULL) {
+        buffer_offset = PACKET_SIZE;
+    }
+    for(uint8_t index = 0; index < (PACKET_SIZE); index++) {
+        parser_event = comms_parse_byte(packet_buffer[buffer_offset + index], &parser_state);
+        if(parser_event != BYTE_OK) {
+            break;
+        }
+    }
+    
+    transport_event = comms_transport_packet(parser_state.received_packet, parser_event);
+    comms_state.parser_output = parser_event;
+    comms_state.transport_output = transport_event;
+
+    buffer_state = NOTHING_ARRIVED;
+
+    return comms_state;
 }
