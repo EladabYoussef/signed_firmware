@@ -1056,8 +1056,6 @@ Discarded input sections
  .text          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .data          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .bss           0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .text.HAL_DMA_Init
-                0x00000000      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_DeInit
                 0x00000000       0xbc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_Start
@@ -1070,8 +1068,6 @@ Discarded input sections
                 0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_PollForTransfer
                 0x00000000      0x1be cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .text.HAL_DMA_IRQHandler
-                0x00000000      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_RegisterCallback
                 0x00000000       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.HAL_DMA_UnRegisterCallback
@@ -1082,19 +1078,6 @@ Discarded input sections
                 0x00000000       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.DMA_SetConfig
                 0x00000000       0x5c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .text.DMA_CalcBaseAndBitshift
-                0x00000000       0x6c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .text.DMA_CheckFifoParam
-                0x00000000       0xf8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .rodata.flagBitshiftOffset.0
-                0x00000000        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_info    0x00000000      0x8e7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_abbrev  0x00000000      0x264 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_aranges
-                0x00000000       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_rnglists
-                0x00000000       0x70 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_macro   0x00000000      0x1c0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0x295 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
@@ -1132,12 +1115,6 @@ Discarded input sections
  .debug_macro   0x00000000       0x89 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0x2aa cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_macro   0x00000000      0x12d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_line    0x00000000      0xf86 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_str     0x00000000    0xbd366 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .comment       0x00000000       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .debug_frame   0x00000000      0x230 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
- .ARM.attributes
-                0x00000000       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
  .group         0x00000000        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj
@@ -1404,8 +1381,6 @@ Discarded input sections
  .text          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .data          0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .bss           0x00000000        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .text.__NVIC_EnableIRQ
-                0x00000000       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_DisableIRQ
                 0x00000000       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_GetPendingIRQ
@@ -1422,8 +1397,6 @@ Discarded input sections
                 0x00000000       0x6e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_SystemReset
                 0x00000000       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .text.HAL_NVIC_EnableIRQ
-                0x00000000       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.HAL_NVIC_DisableIRQ
                 0x00000000       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.HAL_NVIC_SystemReset
@@ -1783,6 +1756,8 @@ Discarded input sections
  .text          0x00000000        0x0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .data          0x00000000        0x0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .bss           0x00000000        0x0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .bss.packet_buffer
+                0x00000000       0x2a CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .data.received_packet
                 0x00000000       0x15 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .data.ack_packet
@@ -1809,8 +1784,8 @@ Discarded input sections
                 0x00000000      0x188 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .text.comms_transport_packet
                 0x00000000       0x90 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_info    0x00000000      0x450 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_abbrev  0x00000000      0x1a0 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_info    0x00000000      0x476 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_abbrev  0x00000000      0x1a2 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_aranges
                 0x00000000       0x58 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_rnglists
@@ -1840,7 +1815,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x20 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_macro   0x00000000       0x1c CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_line    0x00000000      0x579 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
- .debug_str     0x00000000     0x6f8d CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
+ .debug_str     0x00000000     0x6f9b CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .comment       0x00000000       0x44 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .debug_frame   0x00000000      0x128 CMakeFiles/bootloader.dir/Core/Src/comms.c.obj
  .ARM.attributes
@@ -2044,7 +2019,7 @@ Discarded input sections
  .data          0x00000000        0x0 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .bss           0x00000000        0x0 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .text.HAL_UART_MspDeInit
-                0x00000000       0x3c CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x00000000       0x44 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_macro   0x00000000      0xad8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_macro   0x00000000      0x295 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
@@ -2750,7 +2725,7 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000188     0x1c98
+.text           0x08000188     0x2380
                 0x08000188                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000188       0x40 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
@@ -2791,271 +2766,292 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
  .text.HAL_GPIO_Init
                 0x080013d0      0x338 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
                 0x080013d0                HAL_GPIO_Init
+ .text.HAL_DMA_Init
+                0x08001708      0x15c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08001708                HAL_DMA_Init
+ .text.HAL_DMA_IRQHandler
+                0x08001864      0x314 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08001864                HAL_DMA_IRQHandler
+ .text.DMA_CalcBaseAndBitshift
+                0x08001b78       0x6c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .text.DMA_CheckFifoParam
+                0x08001be4       0xf8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .text.__NVIC_SetPriorityGrouping
-                0x08001708       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001cdc       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x08001750       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001d24       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .text.__NVIC_EnableIRQ
+                0x08001d40       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x0800176c       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001d7c       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x080017c0       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- *fill*         0x08001826        0x2 
+                0x08001dd0       0x66 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ *fill*         0x08001e36        0x2 
  .text.SysTick_Config
-                0x08001828       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001e38       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x0800186c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x0800186c                HAL_NVIC_SetPriorityGrouping
+                0x08001e7c       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001e7c                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08001882       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08001882                HAL_NVIC_SetPriority
+                0x08001e92       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001e92                HAL_NVIC_SetPriority
+ .text.HAL_NVIC_EnableIRQ
+                0x08001eca       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001eca                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x080018ba       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x080018ba                HAL_SYSTICK_Config
- *fill*         0x080018d2        0x2 
+                0x08001ee6       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08001ee6                HAL_SYSTICK_Config
+ *fill*         0x08001efe        0x2 
  .text.HAL_Init
-                0x080018d4       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080018d4                HAL_Init
+                0x08001f00       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08001f00                HAL_Init
  .text.HAL_InitTick
-                0x08001918       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08001918                HAL_InitTick
+                0x08001f44       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08001f44                HAL_InitTick
  .text.HAL_IncTick
-                0x08001978       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x08001978                HAL_IncTick
+                0x08001fa4       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08001fa4                HAL_IncTick
  .text.HAL_GetTick
-                0x080019a0       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080019a0                HAL_GetTick
+                0x08001fcc       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x08001fcc                HAL_GetTick
  .text.jump_to_application
-                0x080019b8       0x44 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
-                0x080019b8                jump_to_application
- .text.main     0x080019fc       0x1c CMakeFiles/bootloader.dir/Core/Src/main.c.obj
-                0x080019fc                main
+                0x08001fe4       0x44 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+                0x08001fe4                jump_to_application
+ .text.main     0x08002028       0x20 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x08002028                main
  .text.SystemClock_Config
-                0x08001a18       0xd4 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
-                0x08001a18                SystemClock_Config
+                0x08002048       0xd4 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x08002048                SystemClock_Config
  .text.MX_USART2_UART_Init
-                0x08001aec       0x54 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x0800211c       0x54 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .text.MX_DMA_Init
+                0x08002170       0x40 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
  .text.MX_GPIO_Init
-                0x08001b40       0xd0 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x080021b0       0xd0 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
  .text.Error_Handler
-                0x08001c10        0xc CMakeFiles/bootloader.dir/Core/Src/main.c.obj
-                0x08001c10                Error_Handler
+                0x08002280        0xc CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x08002280                Error_Handler
  .text.NMI_Handler
-                0x08001c1c        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c1c                NMI_Handler
+                0x0800228c        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800228c                NMI_Handler
  .text.HardFault_Handler
-                0x08001c24        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c24                HardFault_Handler
+                0x08002294        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x08002294                HardFault_Handler
  .text.MemManage_Handler
-                0x08001c2c        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c2c                MemManage_Handler
+                0x0800229c        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0800229c                MemManage_Handler
  .text.BusFault_Handler
-                0x08001c34        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c34                BusFault_Handler
+                0x080022a4        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022a4                BusFault_Handler
  .text.UsageFault_Handler
-                0x08001c3c        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c3c                UsageFault_Handler
+                0x080022ac        0x8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022ac                UsageFault_Handler
  .text.SVC_Handler
-                0x08001c44        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c44                SVC_Handler
+                0x080022b4        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022b4                SVC_Handler
  .text.DebugMon_Handler
-                0x08001c52        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c52                DebugMon_Handler
+                0x080022c2        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022c2                DebugMon_Handler
  .text.PendSV_Handler
-                0x08001c60        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c60                PendSV_Handler
+                0x080022d0        0xe CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022d0                PendSV_Handler
  .text.SysTick_Handler
-                0x08001c6e        0xc CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
-                0x08001c6e                SysTick_Handler
- *fill*         0x08001c7a        0x2 
+                0x080022de        0xc CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022de                SysTick_Handler
+ *fill*         0x080022ea        0x2 
+ .text.DMA1_Stream5_IRQHandler
+                0x080022ec       0x14 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x080022ec                DMA1_Stream5_IRQHandler
  .text.HAL_MspInit
-                0x08001c7c       0x50 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x08001c7c                HAL_MspInit
+                0x08002300       0x50 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x08002300                HAL_MspInit
  .text.HAL_UART_MspInit
-                0x08001ccc       0x90 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
-                0x08001ccc                HAL_UART_MspInit
+                0x08002350       0xf4 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x08002350                HAL_UART_MspInit
  .text.Reset_Handler
-                0x08001d5c       0x50 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
-                0x08001d5c                Reset_Handler
+                0x08002444       0x50 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+                0x08002444                Reset_Handler
  .text.Default_Handler
-                0x08001dac        0x2 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
-                0x08001dac                RTC_Alarm_IRQHandler
-                0x08001dac                HASH_RNG_IRQHandler
-                0x08001dac                EXTI2_IRQHandler
-                0x08001dac                TIM8_CC_IRQHandler
-                0x08001dac                TIM1_CC_IRQHandler
-                0x08001dac                DMA2_Stream5_IRQHandler
-                0x08001dac                DMA1_Stream5_IRQHandler
-                0x08001dac                PVD_IRQHandler
-                0x08001dac                SDIO_IRQHandler
-                0x08001dac                TAMP_STAMP_IRQHandler
-                0x08001dac                CAN2_RX1_IRQHandler
-                0x08001dac                EXTI3_IRQHandler
-                0x08001dac                TIM8_TRG_COM_TIM14_IRQHandler
-                0x08001dac                TIM1_UP_TIM10_IRQHandler
-                0x08001dac                TIM8_UP_TIM13_IRQHandler
-                0x08001dac                I2C3_ER_IRQHandler
-                0x08001dac                EXTI0_IRQHandler
-                0x08001dac                I2C2_EV_IRQHandler
-                0x08001dac                DMA1_Stream2_IRQHandler
-                0x08001dac                CAN1_RX0_IRQHandler
-                0x08001dac                FPU_IRQHandler
-                0x08001dac                OTG_HS_WKUP_IRQHandler
-                0x08001dac                CAN2_SCE_IRQHandler
-                0x08001dac                DMA2_Stream2_IRQHandler
-                0x08001dac                SPI1_IRQHandler
-                0x08001dac                TIM6_DAC_IRQHandler
-                0x08001dac                TIM1_BRK_TIM9_IRQHandler
-                0x08001dac                DCMI_IRQHandler
-                0x08001dac                CAN2_RX0_IRQHandler
-                0x08001dac                DMA2_Stream3_IRQHandler
-                0x08001dac                USART6_IRQHandler
-                0x08001dac                USART3_IRQHandler
-                0x08001dac                CAN1_RX1_IRQHandler
-                0x08001dac                UART5_IRQHandler
-                0x08001dac                DMA2_Stream0_IRQHandler
-                0x08001dac                TIM4_IRQHandler
-                0x08001dac                I2C1_EV_IRQHandler
-                0x08001dac                DMA1_Stream6_IRQHandler
-                0x08001dac                DMA1_Stream1_IRQHandler
-                0x08001dac                UART4_IRQHandler
-                0x08001dac                TIM3_IRQHandler
-                0x08001dac                RCC_IRQHandler
-                0x08001dac                TIM8_BRK_TIM12_IRQHandler
-                0x08001dac                Default_Handler
-                0x08001dac                EXTI15_10_IRQHandler
-                0x08001dac                ADC_IRQHandler
-                0x08001dac                DMA1_Stream7_IRQHandler
-                0x08001dac                TIM7_IRQHandler
-                0x08001dac                CAN2_TX_IRQHandler
-                0x08001dac                TIM5_IRQHandler
-                0x08001dac                DMA2_Stream7_IRQHandler
-                0x08001dac                I2C3_EV_IRQHandler
-                0x08001dac                EXTI9_5_IRQHandler
-                0x08001dac                RTC_WKUP_IRQHandler
-                0x08001dac                ETH_WKUP_IRQHandler
-                0x08001dac                SPI2_IRQHandler
-                0x08001dac                OTG_HS_EP1_IN_IRQHandler
-                0x08001dac                DMA1_Stream0_IRQHandler
-                0x08001dac                CAN1_TX_IRQHandler
-                0x08001dac                EXTI4_IRQHandler
-                0x08001dac                FSMC_IRQHandler
-                0x08001dac                ETH_IRQHandler
-                0x08001dac                OTG_HS_EP1_OUT_IRQHandler
-                0x08001dac                WWDG_IRQHandler
-                0x08001dac                TIM2_IRQHandler
-                0x08001dac                OTG_FS_WKUP_IRQHandler
-                0x08001dac                TIM1_TRG_COM_TIM11_IRQHandler
-                0x08001dac                OTG_HS_IRQHandler
-                0x08001dac                EXTI1_IRQHandler
-                0x08001dac                USART2_IRQHandler
-                0x08001dac                I2C2_ER_IRQHandler
-                0x08001dac                DMA2_Stream1_IRQHandler
-                0x08001dac                CAN1_SCE_IRQHandler
-                0x08001dac                FLASH_IRQHandler
-                0x08001dac                DMA2_Stream4_IRQHandler
-                0x08001dac                USART1_IRQHandler
-                0x08001dac                OTG_FS_IRQHandler
-                0x08001dac                SPI3_IRQHandler
-                0x08001dac                DMA1_Stream4_IRQHandler
-                0x08001dac                I2C1_ER_IRQHandler
-                0x08001dac                DMA2_Stream6_IRQHandler
-                0x08001dac                DMA1_Stream3_IRQHandler
- .text.memset   0x08001dae       0x10 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
-                0x08001dae                memset
- *fill*         0x08001dbe        0x2 
+                0x08002494        0x2 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+                0x08002494                RTC_Alarm_IRQHandler
+                0x08002494                HASH_RNG_IRQHandler
+                0x08002494                EXTI2_IRQHandler
+                0x08002494                TIM8_CC_IRQHandler
+                0x08002494                TIM1_CC_IRQHandler
+                0x08002494                DMA2_Stream5_IRQHandler
+                0x08002494                PVD_IRQHandler
+                0x08002494                SDIO_IRQHandler
+                0x08002494                TAMP_STAMP_IRQHandler
+                0x08002494                CAN2_RX1_IRQHandler
+                0x08002494                EXTI3_IRQHandler
+                0x08002494                TIM8_TRG_COM_TIM14_IRQHandler
+                0x08002494                TIM1_UP_TIM10_IRQHandler
+                0x08002494                TIM8_UP_TIM13_IRQHandler
+                0x08002494                I2C3_ER_IRQHandler
+                0x08002494                EXTI0_IRQHandler
+                0x08002494                I2C2_EV_IRQHandler
+                0x08002494                DMA1_Stream2_IRQHandler
+                0x08002494                CAN1_RX0_IRQHandler
+                0x08002494                FPU_IRQHandler
+                0x08002494                OTG_HS_WKUP_IRQHandler
+                0x08002494                CAN2_SCE_IRQHandler
+                0x08002494                DMA2_Stream2_IRQHandler
+                0x08002494                SPI1_IRQHandler
+                0x08002494                TIM6_DAC_IRQHandler
+                0x08002494                TIM1_BRK_TIM9_IRQHandler
+                0x08002494                DCMI_IRQHandler
+                0x08002494                CAN2_RX0_IRQHandler
+                0x08002494                DMA2_Stream3_IRQHandler
+                0x08002494                USART6_IRQHandler
+                0x08002494                USART3_IRQHandler
+                0x08002494                CAN1_RX1_IRQHandler
+                0x08002494                UART5_IRQHandler
+                0x08002494                DMA2_Stream0_IRQHandler
+                0x08002494                TIM4_IRQHandler
+                0x08002494                I2C1_EV_IRQHandler
+                0x08002494                DMA1_Stream6_IRQHandler
+                0x08002494                DMA1_Stream1_IRQHandler
+                0x08002494                UART4_IRQHandler
+                0x08002494                TIM3_IRQHandler
+                0x08002494                RCC_IRQHandler
+                0x08002494                TIM8_BRK_TIM12_IRQHandler
+                0x08002494                Default_Handler
+                0x08002494                EXTI15_10_IRQHandler
+                0x08002494                ADC_IRQHandler
+                0x08002494                DMA1_Stream7_IRQHandler
+                0x08002494                TIM7_IRQHandler
+                0x08002494                CAN2_TX_IRQHandler
+                0x08002494                TIM5_IRQHandler
+                0x08002494                DMA2_Stream7_IRQHandler
+                0x08002494                I2C3_EV_IRQHandler
+                0x08002494                EXTI9_5_IRQHandler
+                0x08002494                RTC_WKUP_IRQHandler
+                0x08002494                ETH_WKUP_IRQHandler
+                0x08002494                SPI2_IRQHandler
+                0x08002494                OTG_HS_EP1_IN_IRQHandler
+                0x08002494                DMA1_Stream0_IRQHandler
+                0x08002494                CAN1_TX_IRQHandler
+                0x08002494                EXTI4_IRQHandler
+                0x08002494                FSMC_IRQHandler
+                0x08002494                ETH_IRQHandler
+                0x08002494                OTG_HS_EP1_OUT_IRQHandler
+                0x08002494                WWDG_IRQHandler
+                0x08002494                TIM2_IRQHandler
+                0x08002494                OTG_FS_WKUP_IRQHandler
+                0x08002494                TIM1_TRG_COM_TIM11_IRQHandler
+                0x08002494                OTG_HS_IRQHandler
+                0x08002494                EXTI1_IRQHandler
+                0x08002494                USART2_IRQHandler
+                0x08002494                I2C2_ER_IRQHandler
+                0x08002494                DMA2_Stream1_IRQHandler
+                0x08002494                CAN1_SCE_IRQHandler
+                0x08002494                FLASH_IRQHandler
+                0x08002494                DMA2_Stream4_IRQHandler
+                0x08002494                USART1_IRQHandler
+                0x08002494                OTG_FS_IRQHandler
+                0x08002494                SPI3_IRQHandler
+                0x08002494                DMA1_Stream4_IRQHandler
+                0x08002494                I2C1_ER_IRQHandler
+                0x08002494                DMA2_Stream6_IRQHandler
+                0x08002494                DMA1_Stream3_IRQHandler
+ .text.memset   0x08002496       0x10 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+                0x08002496                memset
+ *fill*         0x080024a6        0x2 
  .text.__libc_init_array
-                0x08001dc0       0x48 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
-                0x08001dc0                __libc_init_array
+                0x080024a8       0x48 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                0x080024a8                __libc_init_array
  *(.glue_7)
- .glue_7        0x08001e08        0x0 linker stubs
+ .glue_7        0x080024f0        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08001e08        0x0 linker stubs
+ .glue_7t       0x080024f0        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08001e08        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x080024f0        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x08001e08        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08001e08                _init
- .init          0x08001e0c        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x080024f0        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080024f0                _init
+ .init          0x080024f4        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x08001e14        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08001e14                _fini
- .fini          0x08001e18        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08001e20                        . = ALIGN (0x4)
-                0x08001e20                        _etext = .
+ .fini          0x080024fc        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x080024fc                _fini
+ .fini          0x08002500        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08002508                        . = ALIGN (0x4)
+                0x08002508                        _etext = .
 
-.vfp11_veneer   0x08001e20        0x0
- .vfp11_veneer  0x08001e20        0x0 linker stubs
+.vfp11_veneer   0x08002508        0x0
+ .vfp11_veneer  0x08002508        0x0 linker stubs
 
-.v4_bx          0x08001e20        0x0
- .v4_bx         0x08001e20        0x0 linker stubs
+.v4_bx          0x08002508        0x0
+ .v4_bx         0x08002508        0x0 linker stubs
 
-.iplt           0x08001e20        0x0
- .iplt          0x08001e20        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08002508        0x0
+ .iplt          0x08002508        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08001e20       0x18
-                0x08001e20                        . = ALIGN (0x4)
+.rodata         0x08002508       0x20
+                0x08002508                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.AHBPrescTable
-                0x08001e20       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08001e20                AHBPrescTable
+                0x08002508       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08002508                AHBPrescTable
  .rodata.APBPrescTable
-                0x08001e30        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
-                0x08001e30                APBPrescTable
-                0x08001e38                        . = ALIGN (0x4)
+                0x08002518        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+                0x08002518                APBPrescTable
+ .rodata.flagBitshiftOffset.0
+                0x08002520        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+                0x08002528                        . = ALIGN (0x4)
 
-.ARM.extab      0x08001e38        0x0
-                0x08001e38                        . = ALIGN (0x4)
+.ARM.extab      0x08002528        0x0
+                0x08002528                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08001e38                        . = ALIGN (0x4)
+                0x08002528                        . = ALIGN (0x4)
 
-.ARM            0x08001e38        0x8
-                0x08001e38                        . = ALIGN (0x4)
-                0x08001e38                        __exidx_start = .
+.ARM            0x08002528        0x8
+                0x08002528                        . = ALIGN (0x4)
+                0x08002528                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08001e38        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
-                0x08001e40                        __exidx_end = .
-                0x08001e40                        . = ALIGN (0x4)
+ .ARM.exidx     0x08002528        0x8 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x08002530                        __exidx_end = .
+                0x08002530                        . = ALIGN (0x4)
 
-.preinit_array  0x08001e40        0x0
-                0x08001e40                        . = ALIGN (0x4)
-                0x08001e40                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08002530        0x0
+                0x08002530                        . = ALIGN (0x4)
+                0x08002530                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08001e40                        PROVIDE (__preinit_array_end = .)
-                0x08001e40                        . = ALIGN (0x4)
+                0x08002530                        PROVIDE (__preinit_array_end = .)
+                0x08002530                        . = ALIGN (0x4)
 
-.init_array     0x08001e40        0x4
-                0x08001e40                        . = ALIGN (0x4)
-                0x08001e40                        PROVIDE (__init_array_start = .)
+.init_array     0x08002530        0x4
+                0x08002530                        . = ALIGN (0x4)
+                0x08002530                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08001e40        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x08001e44                        PROVIDE (__init_array_end = .)
-                0x08001e44                        . = ALIGN (0x4)
+ .init_array    0x08002530        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x08002534                        PROVIDE (__init_array_end = .)
+                0x08002534                        . = ALIGN (0x4)
 
-.fini_array     0x08001e44        0x4
-                0x08001e44                        . = ALIGN (0x4)
+.fini_array     0x08002534        0x4
+                0x08002534                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08001e44        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .fini_array    0x08002534        0x4 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08001e48                        . = ALIGN (0x4)
-                0x08001e48                        _siccmram = LOADADDR (.ccmram)
+                0x08002538                        . = ALIGN (0x4)
+                0x08002538                        _siccmram = LOADADDR (.ccmram)
 
-.rel.dyn        0x08001e48        0x0
- .rel.iplt      0x08001e48        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x08002538        0x0
+ .rel.iplt      0x08002538        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x08001e48
+.ccmram         0x10000000        0x0 load address 0x08002538
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
  *(.ccmram*)
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _eccmram = .
-                0x08001e48                        _sidata = LOADADDR (.data)
+                0x08002538                        _sidata = LOADADDR (.data)
 
-.data           0x20000000        0xc load address 0x08001e48
+.data           0x20000000        0xc load address 0x08002538
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -3074,10 +3070,10 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
                 0x2000000c                        . = ALIGN (0x4)
  *fill*         0x20000009        0x3 
 
-.igot.plt       0x2000000c        0x0 load address 0x08001e54
+.igot.plt       0x2000000c        0x0 load address 0x08002544
  .igot.plt      0x2000000c        0x0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.tdata          0x2000000c        0x0 load address 0x08001e54
+.tdata          0x2000000c        0x0 load address 0x08002544
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000000c                        . = ALIGN (0x4)
                 0x2000000c                        _edata = .
@@ -3094,7 +3090,7 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000000c        0x0 load address 0x08001e54
+.tbss           0x2000000c        0x0 load address 0x08002544
                 0x2000000c                        _sbss = .
                 0x2000000c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -3111,7 +3107,7 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000000c       0x68 load address 0x08001e54
+.bss            0x2000000c       0xc8 load address 0x08002544
  *(.bss)
  .bss           0x2000000c       0x1c /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.bss*)
@@ -3119,26 +3115,29 @@ LOAD /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.
                 0x20000028                uwTick
  .bss.huart2    0x2000002c       0x48 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
                 0x2000002c                huart2
+ .bss.hdma_usart2_rx
+                0x20000074       0x60 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x20000074                hdma_usart2_rx
  *(COMMON)
-                0x20000074                        . = ALIGN (0x4)
-                0x20000074                        _ebss = .
-                0x20000074                        __bss_end__ = _ebss
+                0x200000d4                        . = ALIGN (0x4)
+                0x200000d4                        _ebss = .
+                0x200000d4                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x20000074      0x604 load address 0x08001e54
-                0x20000078                        . = ALIGN (0x8)
- *fill*         0x20000074        0x4 
+                0x200000d4      0x604 load address 0x08002544
+                0x200000d8                        . = ALIGN (0x8)
+ *fill*         0x200000d4        0x4 
                 [!provide]                        PROVIDE (end = .)
-                0x20000078                        PROVIDE (_end = .)
-                0x20000278                        . = (. + _Min_Heap_Size)
- *fill*         0x20000078      0x200 
-                0x20000678                        . = (. + _Min_Stack_Size)
- *fill*         0x20000278      0x400 
-                0x20000678                        . = ALIGN (0x8)
+                0x200000d8                        PROVIDE (_end = .)
+                0x200002d8                        . = (. + _Min_Heap_Size)
+ *fill*         0x200000d8      0x200 
+                0x200006d8                        . = (. + _Min_Stack_Size)
+ *fill*         0x200002d8      0x400 
+                0x200006d8                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -3162,31 +3161,33 @@ LOAD linker stubs
  .ARM.attributes
                 0x000000f2       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
  .ARM.attributes
-                0x00000126       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x00000126       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .ARM.attributes
-                0x0000015a       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x0000015a       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .ARM.attributes
-                0x0000018e       0x34 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+                0x0000018e       0x34 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .ARM.attributes
-                0x000001c2       0x34 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x000001c2       0x34 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
  .ARM.attributes
-                0x000001f6       0x34 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x000001f6       0x34 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
  .ARM.attributes
-                0x0000022a       0x34 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x0000022a       0x34 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
  .ARM.attributes
-                0x0000025e       0x21 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+                0x0000025e       0x34 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .ARM.attributes
-                0x0000027f       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+                0x00000292       0x21 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
  .ARM.attributes
-                0x000002a1       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+                0x000002b3       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
  .ARM.attributes
-                0x000002d5       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
+                0x000002d5       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
  .ARM.attributes
-                0x000002f7       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+                0x00000309       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_dvmd_tls.o)
  .ARM.attributes
-                0x0000032b       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                0x0000032b       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
  .ARM.attributes
-                0x0000035f       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x0000035f       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000393       0x22 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3194,6 +3195,7 @@ LOAD linker stubs
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .comment       0x00000043       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .comment       0x00000043       0x44 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
@@ -3203,37 +3205,39 @@ LOAD linker stubs
  .comment       0x00000043       0x44 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
  .comment       0x00000043       0x44 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_info     0x00000000     0x7502
+.debug_info     0x00000000     0x838a
  .debug_info    0x00000000      0x512 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_info    0x00000512     0x2f4f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_info    0x00003461      0x8c3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_info    0x00003d24      0x6c3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_info    0x000043e7      0xd8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_info    0x00005173      0x944 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_info    0x00005ab7      0x2de CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_info    0x00005d95      0xb44 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_info    0x000068d9      0x112 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_info    0x000069eb      0x8fc CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_info    0x000072e7       0x30 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
- .debug_info    0x00007317       0xe0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
- .debug_info    0x000073f7      0x10b /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .debug_info    0x000043e7      0x8e7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_info    0x00004cce      0xd8c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_info    0x00005a5a      0x944 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_info    0x0000639e      0x2de CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_info    0x0000667c      0xde0 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_info    0x0000745c      0x3a9 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_info    0x00007805      0x96a CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_info    0x0000816f       0x30 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+ .debug_info    0x0000819f       0xe0 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_info    0x0000827f      0x10b /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_abbrev   0x00000000     0x1538
+.debug_abbrev   0x00000000     0x18f3
  .debug_abbrev  0x00000000      0x11a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_abbrev  0x0000011a      0x30e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_abbrev  0x00000428      0x2b7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_abbrev  0x000006df      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_abbrev  0x000008b3      0x31d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_abbrev  0x00000bd0      0x214 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_abbrev  0x00000de4      0x13b CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_abbrev  0x00000f1f      0x259 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_abbrev  0x00001178       0x73 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_abbrev  0x000011eb      0x1c2 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_abbrev  0x000013ad       0x24 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
- .debug_abbrev  0x000013d1       0x9e /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
- .debug_abbrev  0x0000146f       0xc9 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .debug_abbrev  0x000008b3      0x264 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_abbrev  0x00000b17      0x31d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_abbrev  0x00000e34      0x214 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_abbrev  0x00001048      0x13b CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_abbrev  0x00001183      0x27b CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x000013fe      0x169 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_abbrev  0x00001567      0x201 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_abbrev  0x00001768       0x24 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+ .debug_abbrev  0x0000178c       0x9e /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x0000182a       0xc9 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_aranges  0x00000000      0x688
+.debug_aranges  0x00000000      0x728
  .debug_aranges
                 0x00000000       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_aranges
@@ -3243,26 +3247,28 @@ LOAD linker stubs
  .debug_aranges
                 0x000002b8       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
  .debug_aranges
-                0x00000310      0x130 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x00000310       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_aranges
-                0x00000440       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x000003a0      0x130 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_aranges
-                0x00000530       0x20 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+                0x000004d0       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_aranges
-                0x00000550       0x40 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x000005c0       0x20 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
  .debug_aranges
-                0x00000590       0x60 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x000005e0       0x48 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
  .debug_aranges
-                0x000005f0       0x30 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x00000628       0x68 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_aranges
-                0x00000620       0x28 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+                0x00000690       0x30 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_aranges
-                0x00000648       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+                0x000006c0       0x28 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
  .debug_aranges
-                0x00000668       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                0x000006e8       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_aranges
+                0x00000708       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
 .debug_rnglists
-                0x00000000      0x4ec
+                0x00000000      0x568
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_rnglists
@@ -3272,25 +3278,27 @@ LOAD linker stubs
  .debug_rnglists
                 0x0000023c       0x3f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
  .debug_rnglists
-                0x0000027b       0xe0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x0000027b       0x70 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
  .debug_rnglists
-                0x0000035b       0xaf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+                0x000002eb       0xe0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .debug_rnglists
-                0x0000040a       0x13 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+                0x000003cb       0xaf cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .debug_rnglists
-                0x0000041d       0x2d CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+                0x0000047a       0x13 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
  .debug_rnglists
-                0x0000044a       0x43 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+                0x0000048d       0x33 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x0000048d       0x20 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+                0x000004c0       0x49 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
  .debug_rnglists
-                0x000004ad       0x19 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+                0x00000509       0x20 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_rnglists
-                0x000004c6       0x13 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+                0x00000529       0x19 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
  .debug_rnglists
-                0x000004d9       0x13 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+                0x00000542       0x13 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_rnglists
+                0x00000555       0x13 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_macro    0x00000000    0x1f41a
+.debug_macro    0x00000000    0x1f5da
  .debug_macro   0x00000000      0x1ba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x000001ba      0xad8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_macro   0x00000c92       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
@@ -3332,60 +3340,64 @@ LOAD linker stubs
  .debug_macro   0x0001e439      0x1bb cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_macro   0x0001e5f4      0x1de cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_macro   0x0001e7d2      0x1c0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_macro   0x0001e992      0x1ba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_macro   0x0001eb4c      0x21a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_macro   0x0001ed66       0xcf CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_macro   0x0001ee35      0x1cd CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_macro   0x0001f002       0x7c CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_macro   0x0001f07e      0x1d3 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_macro   0x0001f251      0x1c9 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_macro   0x0001e992      0x1c0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_macro   0x0001eb52      0x1ba cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_macro   0x0001ed0c      0x21a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_macro   0x0001ef26       0xcf CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_macro   0x0001eff5      0x1cd CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001f1c2       0x7c CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_macro   0x0001f23e      0x1d3 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_macro   0x0001f411      0x1c9 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
 
-.debug_line     0x00000000     0x7d08
+.debug_line     0x00000000     0x8cec
  .debug_line    0x00000000      0x79e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_line    0x0000079e     0x2562 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_line    0x00002d00      0xe29 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_line    0x00003b29      0xb6f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_line    0x00004698      0xcea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_line    0x00005382      0xa1d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_line    0x00005d9f      0x493 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_line    0x00006232      0x829 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_line    0x00006a5b      0x7d7 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_line    0x00007232      0x776 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_line    0x000079a8       0x7a CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
- .debug_line    0x00007a22      0x17e /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
- .debug_line    0x00007ba0      0x168 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .debug_line    0x00004698      0xf86 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_line    0x0000561e      0xcea cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_line    0x00006308      0xa1d cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_line    0x00006d25      0x493 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_line    0x000071b8      0x844 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_line    0x000079fc      0x7ef CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_line    0x000081eb      0x7a1 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_line    0x0000898c       0x7a CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+ .debug_line    0x00008a06      0x17e /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_line    0x00008b84      0x168 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_str      0x00000000    0xbf451
- .debug_str     0x00000000    0xbf451 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
+.debug_str      0x00000000    0xbf797
+ .debug_str     0x00000000    0xbf797 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
                               0xbcf4c (size before relaxing)
- .debug_str     0x000bf451    0xbd961 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
- .debug_str     0x000bf451    0xbd380 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .debug_str     0x000bf451    0xbd0c7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_str     0x000bf451    0xbd84c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_str     0x000bf451    0xbdad0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_str     0x000bf451    0x87ea9 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_str     0x000bf451    0xbd742 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_str     0x000bf451    0xbcffd CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_str     0x000bf451    0xbd5b3 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_str     0x000bf451       0xb2 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
- .debug_str     0x000bf451      0x211 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
- .debug_str     0x000bf451      0x272 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .debug_str     0x000bf797    0xbd961 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
+ .debug_str     0x000bf797    0xbd380 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_str     0x000bf797    0xbd0c7 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_str     0x000bf797    0xbd366 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_str     0x000bf797    0xbd84c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_str     0x000bf797    0xbdad0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_str     0x000bf797    0x87ea9 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_str     0x000bf797    0xbdc7d CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_str     0x000bf797    0xbd297 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_str     0x000bf797    0xbd624 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_str     0x000bf797       0xb2 CMakeFiles/bootloader.dir/startup_stm32f407xx.s.obj
+ .debug_str     0x000bf797      0x211 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_str     0x000bf797      0x272 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
-.debug_frame    0x00000000     0x1714
+.debug_frame    0x00000000     0x1984
  .debug_frame   0x00000000       0x50 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f4xx.c.obj
  .debug_frame   0x00000050      0x8ec cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj
  .debug_frame   0x0000093c      0x1d8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
  .debug_frame   0x00000b14      0x130 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_frame   0x00000c44      0x4b8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_frame   0x000010fc      0x31c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_frame   0x00001418       0x34 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
- .debug_frame   0x0000144c       0xa8 CMakeFiles/bootloader.dir/Core/Src/main.c.obj
- .debug_frame   0x000014f4       0xf8 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_frame   0x000015ec       0x7c CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_frame   0x00001668       0x2c /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
- .debug_frame   0x00001694       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
- .debug_frame   0x000016c8       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
- .debug_frame   0x000016e8       0x2c /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00000c44      0x230 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj
+ .debug_frame   0x00000e74      0x4b8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_frame   0x0000132c      0x31c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_frame   0x00001648       0x34 CMakeFiles/bootloader.dir/Core/Src/bootloader.c.obj
+ .debug_frame   0x0000167c       0xcc CMakeFiles/bootloader.dir/Core/Src/main.c.obj
+ .debug_frame   0x00001748      0x114 CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_frame   0x0000185c       0x7c CMakeFiles/bootloader.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_frame   0x000018d8       0x2c /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00001904       0x34 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00001938       0x20 /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00001958       0x2c /home/nidhogg/.local/share/stm32cube/bundles/gnu-tools-for-stm32/14.3.1+st.2/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/libg_nano.a(libc_a-init.o)
 
 .debug_line_str
                 0x00000000       0x96

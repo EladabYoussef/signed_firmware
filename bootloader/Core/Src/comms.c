@@ -1,6 +1,8 @@
 #include "comms.h"
 #include <stdint.h>
 
+uint8_t packet_buffer[(PACKET_BUFFER_LENGTH) * sizeof(packet_t)];
+
 static packet_t received_packet = {
     .sof = 0xa5,
     .type = DATA_PACKET,

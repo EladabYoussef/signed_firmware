@@ -1,7 +1,7 @@
 #include <stdint.h>
 #include <string.h>
 
-#define PACKET_BUFFER_LENGTH (8U)
+#define PACKET_BUFFER_LENGTH (2U)
 #define MAX_DATA_LENGTH (16U)
 #define CRC_LENGTH (1U)
 #define SOF_LENGTH (1U)

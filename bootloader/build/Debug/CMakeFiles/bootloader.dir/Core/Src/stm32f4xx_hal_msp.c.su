@@ -1,3 +1,3 @@
-/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:62:6:HAL_MspInit	16	static
-/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:87:6:HAL_UART_MspInit	48	static
-/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:124:6:HAL_UART_MspDeInit	16	static
+/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:63:6:HAL_MspInit	16	static
+/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:88:6:HAL_UART_MspInit	48	static
+/home/nidhogg/Desktop/projects/signed_firmware/bootloader/Core/Src/stm32f4xx_hal_msp.c:144:6:HAL_UART_MspDeInit	16	static
