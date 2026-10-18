@@ -2,11 +2,12 @@
 #include <string.h>
 #include <stdbool.h>
 
-#define PACKET_BUFFER_LENGTH (2U)
+#define PACKET_BUFFER_LENGTH (64U)
 #define MAX_DATA_LENGTH (16U)
 #define CRC_LENGTH (1U)
 #define SOF_LENGTH (1U)
 #define PACKET_SIZE (21U)
+#define TIMEOUT_MS (50U)
 
 typedef enum parser_state_e {
     REC_SOF,
@@ -69,15 +70,13 @@ typedef struct comms_state_t {
     transport_event_e transport_output;
 }comms_state_t;
 
-typedef enum packet_buffer_state_e {
-    FIRST_HALF_FULL,
-    SECOND_HALF_FULL,
-    NOTHING_ARRIVED
-}packet_buffer_state_e;
 
-extern uint8_t packet_buffer[PACKET_BUFFER_LENGTH * PACKET_SIZE];
+extern volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
 extern parser_t parser_state;
-extern volatile packet_buffer_state_e buffer_state;
 
 void comms_setup();
-comms_state_t comms_update(const parser_t *parser_state);
+comms_state_t comms_update(
+    parser_t *parser_state,
+    uint8_t *tail,
+    const uint8_t head,
+    const uint32_t current_time_stamp);

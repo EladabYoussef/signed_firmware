@@ -1,8 +1,8 @@
 #include "comms.h"
 #include <stdint.h>
 
-uint8_t packet_buffer[PACKET_BUFFER_LENGTH * PACKET_SIZE];
-volatile packet_buffer_state_e buffer_state = NOTHING_ARRIVED;
+volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
+static uint32_t last_byte_time_stamp = 0;
 
 
 static packet_t received_packet = {
@@ -166,37 +166,26 @@ static transport_event_e comms_transport_packet(const packet_t *packet, parser_e
     return SENT_ACK;
 }
 
-comms_state_t comms_update(const parser_t *parser_state) {
-    if(buffer_state == NOTHING_ARRIVED) {
-        return (comms_state_t){
-            .parser_output=BYTE_DISCARDED,
-            .transport_output=SENT_NOTHING
-        };
-    }
-    comms_state_t comms_state;
-    uint8_t buffer_offset = 0;
-    parser_event_e parser_event = BYTE_DISCARDED;
-    transport_event_e transport_event;
+comms_state_t comms_update(parser_t *parser_state, uint8_t *tail, const uint8_t head, const uint32_t current_time_stamp) {
+    comms_state_t out = {
+        .parser_output= BYTE_DISCARDED,
+        .transport_output = SENT_NOTHING
+    };
 
-    while(parser_event == BYTE_DISCARDED) {
-        parser_event = 
-    }
+    while ((*tail) != head) {
+        if((parser_state->current_state != REC_SOF) && 
+        ((uint32_t)(current_time_stamp - last_byte_time_stamp) > TIMEOUT_MS)) {
+            comms_parser_setup(parser_state);
+        }
+        parser_event_e parser_event = comms_parse_byte(packet_buffer[*tail], parser_state);
+        *tail = (*tail + 1u) & (PACKET_BUFFER_LENGTH - 1u);
+        last_byte_time_stamp = current_time_stamp;
 
-    if(buffer_state == SECOND_HALF_FULL) {
-        buffer_offset = PACKET_SIZE;
-    }
-    for(uint8_t index = SOF_LENGTH; index < PACKET_SIZE; index++) {
-        parser_event = comms_parse_byte(packet_buffer[buffer_offset + index], parser_state);
-        if(parser_event != BYTE_OK) {
-            break;
+        if((parser_event != BYTE_OK) && (parser_event != BYTE_DISCARDED)) {
+            out.parser_output = parser_event;
+            out.transport_output = comms_transport_packet(parser_state->received_packet, parser_event);
+            return out;
         }
     }
-    
-    transport_event = comms_transport_packet(parser_state->received_packet, parser_event);
-    comms_state.parser_output = parser_event;
-    comms_state.transport_output = transport_event;
-
-    buffer_state = NOTHING_ARRIVED;
-
-    return comms_state;
+    return out;
 }
