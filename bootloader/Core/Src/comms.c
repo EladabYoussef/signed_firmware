@@ -2,7 +2,7 @@
 #include <stdint.h>
 
 uint8_t packet_buffer[PACKET_BUFFER_LENGTH * PACKET_SIZE];
-packet_buffer_state_e buffer_state = NOTHING_ARRIVED;
+volatile packet_buffer_state_e buffer_state = NOTHING_ARRIVED;
 
 
 static packet_t received_packet = {
@@ -73,7 +73,7 @@ static void send_ack_nack_packet(packet_type_e type) {
 
 }
 
-parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
+static parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
     switch(parser->current_state) {
         case REC_SOF: {
             if(byte == 0xa5) {
@@ -127,6 +127,7 @@ parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
                 }
                 return BYTE_OK;
             }
+            return INVALID_LENGTH;
             
         }break;
         case REC_CRC: {
@@ -146,7 +147,7 @@ parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
     }
 }
 
-transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output) {
+static transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output) {
     if(parsing_output != VALID_PACKET) {
         send_ack_nack_packet(NACK_PACKET);
         return SENT_NACK_INVALID_PACKET;
@@ -165,23 +166,33 @@ transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e 
     return SENT_ACK;
 }
 
-comms_state_t comms_update(void) {
+comms_state_t comms_update(const parser_t *parser_state) {
+    if(buffer_state == NOTHING_ARRIVED) {
+        return (comms_state_t){
+            .parser_output=BYTE_DISCARDED,
+            .transport_output=SENT_NOTHING
+        };
+    }
     comms_state_t comms_state;
     uint8_t buffer_offset = 0;
-    parser_event_e parser_event;
+    parser_event_e parser_event = BYTE_DISCARDED;
     transport_event_e transport_event;
+
+    while(parser_event == BYTE_DISCARDED) {
+        parser_event = 
+    }
 
     if(buffer_state == SECOND_HALF_FULL) {
         buffer_offset = PACKET_SIZE;
     }
-    for(uint8_t index = 0; index < (PACKET_SIZE); index++) {
-        parser_event = comms_parse_byte(packet_buffer[buffer_offset + index], &parser_state);
+    for(uint8_t index = SOF_LENGTH; index < PACKET_SIZE; index++) {
+        parser_event = comms_parse_byte(packet_buffer[buffer_offset + index], parser_state);
         if(parser_event != BYTE_OK) {
             break;
         }
     }
     
-    transport_event = comms_transport_packet(parser_state.received_packet, parser_event);
+    transport_event = comms_transport_packet(parser_state->received_packet, parser_event);
     comms_state.parser_output = parser_event;
     comms_state.transport_output = transport_event;
 

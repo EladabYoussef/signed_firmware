@@ -30,8 +30,8 @@ typedef enum parser_event_e {
 typedef enum transport_event_e{
     SENT_ACK,
     SENT_NACK_INCORRECT_SEQUENCE,
-    SENT_NACK_INVALID_PACKET
-    
+    SENT_NACK_INVALID_PACKET,
+    SENT_NOTHING 
 }transport_event_e;
 
 typedef enum packet_type_e {
@@ -75,11 +75,9 @@ typedef enum packet_buffer_state_e {
     NOTHING_ARRIVED
 }packet_buffer_state_e;
 
-extern uint8_t packet_buffer[(PACKET_BUFFER_LENGTH) * sizeof(packet_t)];
+extern uint8_t packet_buffer[PACKET_BUFFER_LENGTH * PACKET_SIZE];
 extern parser_t parser_state;
-extern packet_buffer_state_e buffer_state;
+extern volatile packet_buffer_state_e buffer_state;
 
 void comms_setup();
-parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser);
-transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output);
-comms_state_t comms_update(void);
+comms_state_t comms_update(const parser_t *parser_state);
