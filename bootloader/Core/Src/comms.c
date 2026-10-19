@@ -1,6 +1,8 @@
 #include "comms.h"
 #include <stdint.h>
 
+#define CRC8_POLYNOMIAL (0x07U)
+
 volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
 static uint32_t last_byte_time_stamp = 0;
 
@@ -48,11 +50,38 @@ static void comms_parser_setup(parser_t *parser) {
 }
 
 static uint8_t running_crc(uint8_t byte, uint8_t curr_crc) {
+    uint8_t crc = (uint8_t)(curr_crc ^ byte);
 
+    for (uint8_t bit = 0U; bit < 8U; bit++) {
+        if ((crc & 0x80U) != 0U) {
+            crc = (uint8_t)((crc << 1) ^ CRC8_POLYNOMIAL);
+        } else {
+            crc = (uint8_t)(crc << 1);
+        }
+    }
+    return crc;
 }
 
 static uint8_t comms_compute_crc(const void *packet, packet_type_e type){
+    uint8_t crc = 0;
+    switch(type) {
+        case DATA_PACKET: {
+            packet_t *p = (packet_t*)packet;
 
+            crc = running_crc((uint8_t)p->type, crc);
+            crc = running_crc((uint8_t)p->length, crc);
+            crc = running_crc((uint8_t)p->sequence, crc);
+            for (uint8_t i = 0; i < MAX_DATA_LENGTH; i++) {
+                crc = running_crc(p->data[i], crc);
+            }
+        }break;
+        default: {
+            receiver_packet_t *p = (receiver_packet_t*)packet;
+            crc = running_crc((uint8_t)p->type, crc);
+            crc = running_crc((uint8_t)p->sequence, crc);
+        }break;
+    }
+    return crc;
 }
 
 static uint8_t setup_ack_nack_packet(receiver_packet_t *packet) {
@@ -69,8 +98,28 @@ void comms_setup() {
     setup_ack_nack_packet(&nack_packet);
 }
 
-static void send_ack_nack_packet(packet_type_e type) {
+static bool send_ack_nack_packet(packet_type_e type) {
+    uint8_t payload[PACKET_SIZE];
 
+    switch(type) {
+        case NACK_PACKET: {
+            payload[0] = nack_packet.sof;
+            payload[1] = (uint8_t)nack_packet.type;
+            payload[2] = nack_packet.sequence;
+            payload[3] = nack_packet.crc;
+            return true;
+        }break;
+        case ACK_PACKET: {
+            payload[0] = ack_packet.sof;
+            payload[1] = (uint8_t)ack_packet.type;
+            payload[2] = ack_packet.sequence;
+            payload[3] = ack_packet.crc;
+            return true;
+        }break;
+        default: {
+            return false;
+        }break;
+    }
 }
 
 static parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
