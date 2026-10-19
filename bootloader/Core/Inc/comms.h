@@ -1,6 +1,8 @@
 #include <stdint.h>
 #include <string.h>
 #include <stdbool.h>
+#include "stm32f4xx.h"
+#include "stm32f4xx_hal_uart.h"
 
 #define PACKET_BUFFER_LENGTH (64U)
 #define MAX_DATA_LENGTH (16U)
@@ -73,6 +75,7 @@ typedef struct comms_state_t {
 
 extern volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
 extern parser_t parser_state;
+extern UART_HandleTypeDef *uart_handle2;
 
 void comms_setup();
 comms_state_t comms_update(

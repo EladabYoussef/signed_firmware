@@ -107,19 +107,20 @@ static bool send_ack_nack_packet(packet_type_e type) {
             payload[1] = (uint8_t)nack_packet.type;
             payload[2] = nack_packet.sequence;
             payload[3] = nack_packet.crc;
-            return true;
         }break;
         case ACK_PACKET: {
             payload[0] = ack_packet.sof;
             payload[1] = (uint8_t)ack_packet.type;
             payload[2] = ack_packet.sequence;
             payload[3] = ack_packet.crc;
-            return true;
         }break;
+
         default: {
             return false;
         }break;
     }
+    HAL_UART_Transmit_IT(uart_handle2, payload, PACKET_SIZE);
+    return true;
 }
 
 static parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
