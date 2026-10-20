@@ -2,14 +2,11 @@
 #include <string.h>
 #include <stdbool.h>
 #include "stm32f4xx.h"
-#include "stm32f4xx_hal_uart.h"
+#include "stm32f4xx_hal_uart.h" 
 
-#define PACKET_BUFFER_LENGTH (64U)
 #define MAX_DATA_LENGTH (16U)
-#define CRC_LENGTH (1U)
-#define SOF_LENGTH (1U)
-#define PACKET_SIZE (21U)
-#define TIMEOUT_MS (50U)
+#define PACKET_BUFFER_LENGTH (64U)
+
 
 typedef enum parser_state_e {
     REC_SOF,

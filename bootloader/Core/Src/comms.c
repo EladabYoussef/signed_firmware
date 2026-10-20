@@ -1,11 +1,18 @@
 #include "comms.h"
+#include "stm32f4xx_hal_uart.h"
 #include <stdint.h>
 
 #define CRC8_POLYNOMIAL (0x07U)
+#define RECIEVER_PACKET_SIZE (4U)
+#define CRC_LENGTH (1U)
+#define SOF_LENGTH (1U)
+#define PACKET_SIZE (21U)
+#define TIMEOUT_MS (50U)
 
+UART_HandleTypeDef *uart_handle2;
 volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
 static uint32_t last_byte_time_stamp = 0;
-
+static uint8_t payload[RECIEVER_PACKET_SIZE];
 
 static packet_t received_packet = {
     .sof = 0xa5,
@@ -99,7 +106,9 @@ void comms_setup() {
 }
 
 static bool send_ack_nack_packet(packet_type_e type) {
-    uint8_t payload[PACKET_SIZE];
+    if(uart_handle2->gState != HAL_UART_STATE_READY) {
+        return false;
+    }
 
     switch(type) {
         case NACK_PACKET: {
@@ -119,8 +128,10 @@ static bool send_ack_nack_packet(packet_type_e type) {
             return false;
         }break;
     }
-    HAL_UART_Transmit_IT(uart_handle2, payload, PACKET_SIZE);
-    return true;
+    if(HAL_UART_Transmit_IT(uart_handle2, payload, RECIEVER_PACKET_SIZE) == HAL_OK) {
+        return true;
+    }
+    return false;
 }
 
 static parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
@@ -199,19 +210,32 @@ static parser_event_e comms_parse_byte(uint8_t byte, parser_t *parser) {
 
 static transport_event_e comms_transport_packet(const packet_t *packet, parser_event_e parsing_output) {
     if(parsing_output != VALID_PACKET) {
-        send_ack_nack_packet(NACK_PACKET);
-        return SENT_NACK_INVALID_PACKET;
+        if(send_ack_nack_packet(NACK_PACKET)) {
+            return SENT_NACK_INVALID_PACKET;
+        }
+        return SENT_NOTHING;
     }
     if((packet->sequence != (uint8_t)(current_sequence + 1u)) && (packet->sequence != (current_sequence))) {
-        send_ack_nack_packet(NACK_PACKET);
-        return SENT_NACK_INCORRECT_SEQUENCE;
+        if(send_ack_nack_packet(NACK_PACKET)) {
+            return SENT_NACK_INCORRECT_SEQUENCE;
+        }
+        return SENT_NOTHING;
     }
     else if (packet->sequence == (uint8_t)(current_sequence + 1u)) {
+        ack_packet.sequence = (uint8_t)(current_sequence + 1u);
+        ack_packet.crc = comms_compute_crc(&ack_packet, ACK_PACKET);
+        if(!send_ack_nack_packet(ACK_PACKET)) {
+            return SENT_NOTHING;
+        }
         ++current_sequence;
     }
-    ack_packet.sequence = current_sequence;
-    ack_packet.crc = comms_compute_crc(&ack_packet, ACK_PACKET);
-    send_ack_nack_packet(ACK_PACKET);
+    else {
+        ack_packet.sequence = current_sequence;
+        ack_packet.crc = comms_compute_crc(&ack_packet, ACK_PACKET);
+        if(!send_ack_nack_packet(ACK_PACKET)) {
+            return SENT_NOTHING;
+        }
+    }
 
     return SENT_ACK;
 }
