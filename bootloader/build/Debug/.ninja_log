@@ -39,3 +39,5 @@
 1	68	1794404324709389632	CMakeFiles/bootloader.dir/Core/Src/main.c.obj	b87231665fb48ce2
 1	79	1794404324708970097	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
 79	113	1794404324786970821	bootloader.elf	caacda862ee78209
+1	82	1794405021712425307	CMakeFiles/bootloader.dir/Core/Src/comms.c.obj	621801543c878f2
+82	116	1794405021793901987	bootloader.elf	caacda862ee78209

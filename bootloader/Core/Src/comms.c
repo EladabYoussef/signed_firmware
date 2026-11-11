@@ -29,7 +29,7 @@ static volatile uint8_t packet_buffer[PACKET_BUFFER_LENGTH];
 static parser_t parser_state;
 static packet_t received_packet;
 static uint32_t last_byte_time_stamp;
-static uint32_t rx_dma_completions;
+static volatile uint32_t rx_dma_completions;
 static uint32_t rx_bytes_consumed;
 static uint8_t current_sequence;
 static bool has_last_byte_time_stamp;
