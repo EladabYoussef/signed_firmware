@@ -13,6 +13,15 @@
 #define REGION_A_END_ADDRESS ((uint32_t)0x0807FFFF)
 #define REGION_B_END_ADDRESS ((uint32_t)0x080FFFFF)
 
+static void flash_invalidate_cache() {
+    __HAL_FLASH_DATA_CACHE_DISABLE();
+    __HAL_FLASH_INSTRUCTION_CACHE_DISABLE();
+    __HAL_FLASH_DATA_CACHE_RESET();
+    __HAL_FLASH_INSTRUCTION_CACHE_RESET();
+    __HAL_FLASH_INSTRUCTION_CACHE_ENABLE();
+    __HAL_FLASH_DATA_CACHE_ENABLE();
+}
+
 void flash_erase_main_app(sectors_e sector) {
     HAL_FLASH_Unlock();
 
@@ -23,7 +32,6 @@ void flash_erase_main_app(sectors_e sector) {
             erase_init.TypeErase = FLASH_TYPEERASE_SECTORS;
             erase_init.Sector = REGION_A_START_SECTOR;
             erase_init.NbSectors = REGION_A_END_SECTOR - REGION_A_START_SECTOR + 1;
-            erase_init.VoltageRange = FLASH_VOLTAGE_RANGE_3;
             break;
         case SECTOR_B:
             erase_init.TypeErase = FLASH_TYPEERASE_SECTORS;
@@ -35,14 +43,16 @@ void flash_erase_main_app(sectors_e sector) {
             return;
     }
 
+    erase_init.VoltageRange = FLASH_VOLTAGE_RANGE_3;
+
     if(HAL_FLASHEx_Erase(&erase_init, &sector_error) != HAL_OK) {
         //i will be adding error handling here later
-        
+        flash_invalidate_cache();
         HAL_FLASH_Lock();
         return;
     }
     
-
+    flash_invalidate_cache();
     HAL_FLASH_Lock();
 }
 
@@ -53,12 +63,12 @@ void flash_write_main_app(sectors_e sector,
     
     switch(sector) {
         case SECTOR_A:
-            if(address < REGION_A_START_ADDRESS || address >= REGION_A_END_ADDRESS) {
+            if(address < REGION_A_START_ADDRESS || (address+length*4) >= REGION_A_END_ADDRESS) {
                 return;
             }
             break;
         case SECTOR_B:
-            if(address < REGION_B_START_ADDRESS || address >= REGION_B_END_ADDRESS) {
+            if(address < REGION_B_START_ADDRESS || (address+length*4) >= REGION_B_END_ADDRESS) {
                 return;
             }
             break;
@@ -73,5 +83,6 @@ void flash_write_main_app(sectors_e sector,
             break;
         }
     }
+    flash_invalidate_cache();
     HAL_FLASH_Lock();
 }
