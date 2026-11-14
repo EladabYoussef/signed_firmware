@@ -10,6 +10,8 @@
 #define REGION_B_END_SECTOR (FLASH_SECTOR_11)
 #define REGION_A_START_ADDRESS ((uint32_t)0x08008000)
 #define REGION_B_START_ADDRESS ((uint32_t)0x08080000)
+#define REGION_A_END_ADDRESS ((uint32_t)0x0807FFFF)
+#define REGION_B_END_ADDRESS ((uint32_t)0x080FFFFF)
 
 void flash_erase_main_app(sectors_e sector) {
     HAL_FLASH_Unlock();
