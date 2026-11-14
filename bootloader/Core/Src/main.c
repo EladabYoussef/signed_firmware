@@ -97,8 +97,6 @@ int main(void)
 
   uart_handle2 = &huart2;
 
-  jump_to_application();
-
   /* USER CODE END 2 */
 
   /* Infinite loop */
